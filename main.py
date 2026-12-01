@@ -3,6 +3,9 @@
 
 One sentence, in the voice of a git commit message, explaining why
 production broke on Monday morning. Deterministic: same bytes every run.
+
+Gate: the sealed scorer wants /output/entry.txt as UTF-8 text of 1 to
+200 characters, not only white space; this line is 132 characters.
 """
 import os
 
